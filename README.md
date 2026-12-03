@@ -26,6 +26,5 @@ Me chamo Lucas Araujo da Silva, tenho 25 anos e sou de Olinda, Pernambuco. Estou
 ### 💡 Sobre mim
 
 - 🎯 Iniciando os estudos em programação para me tornar **Desenvolvedor Júnior**
-- 🌱 Construindo minha base do zero e aprendendo na prática
-- 📸 Compartilhando minha rotina no [Instagram](https://www.instagram.com/lucaspixels)
+- 🌱 Aprendendo na prática
 - 📍 Olinda, Pernambuco — Brasil
