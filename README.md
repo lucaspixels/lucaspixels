@@ -1,17 +1,10 @@
 # 👨🏻‍💻 Lucas Araujo
 
-**`Desenvolvedor Junior 🚀`**
+**`Em busca da primeira oportunidade como Desenvolvedor Júnior`**
 
-Me chamo Lucas Araujo da Silva, tenho 25 anos e sou de Olinda, Pernambuco. Sou apaixonado por tecnologia e desenvolvimento, sempre buscando aprender algo novo todos os dias e evoluir na prática construindo projetos. Você também pode acompanhar minha jornada pelo **[Instagram](https://www.instagram.com/lucaspixels)**.
+Me chamo Lucas Araujo da Silva, tenho 25 anos e sou de Olinda, Pernambuco. Estou iniciando minha jornada na área de programação com o objetivo de aprender na prática e me tornar um Desenvolvedor Júnior. Você também pode acompanhar minha evolução pelo **[Instagram](https://www.instagram.com/lucaspixels)**.
 
 <p align="left">
-    <a href="https://github.com/lucaspixels?tab=repositories&sort=stargazers">
-        <img 
-            alt="Total de estrelas" 
-            title="Total de estrelas GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/stars/lucaspixels?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"
-        />
-    </a>
     <a href="https://github.com/lucaspixels?tab=followers">
         <img 
             alt="Seguidores" 
@@ -30,116 +23,9 @@ Me chamo Lucas Araujo da Silva, tenho 25 anos e sou de Olinda, Pernambuco. Sou a
 
 ---
 
-### 🤖 Linguagens e Tecnologias
-
-<img 
-    align="left" 
-    alt="HTML"
-    title="HTML" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="CSS" 
-    title="CSS"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="JavaScript" 
-    title="JavaScript"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="TypeScript"
-    title="TypeScript" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="React"
-    title="React" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Node.js" 
-    title="Node.js"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Python" 
-    title="Python"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Git" 
-    title="Git"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
-/>
-
-<br/>
-<br/>
-
----
-
-### 📊 Estatísticas
-
-<p>
-  <img 
-    align="left" 
-    alt="GitHub Stats" 
-    height="200" 
-    style="padding-right: 10px;" 
-    src="https://github-readme-stats.vercel.app/api?username=lucaspixels&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
-  />
-
-  <img 
-    align="left" 
-    alt="Linguagens mais usadas" 
-    height="200" 
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucaspixels&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" 
-  />
-</p>
-
-<br/><br/><br/><br/><br/><br/><br/><br/><br/>
-
----
-
-### 🔥 Sequência de Contribuições
-
-<p align="center">
-  <img 
-    src="https://streak-stats.demolab.com?user=lucaspixels&theme=tokyonight&hide_border=true&locale=pt_BR" 
-    alt="GitHub Streak" 
-  />
-</p>
-
----
-
 ### 💡 Sobre mim
 
-- 💻 **Desenvolvedor Júnior** em constante evolução
-- 🌱 Sempre aprendendo algo novo em tecnologia
-- 📸 Me acompanhe no [Instagram](https://www.instagram.com/lucaspixels)
-- 🚀 Apaixonado por desenvolvimento e inovação
+- 🎯 Iniciando os estudos em programação para me tornar **Desenvolvedor Júnior**
+- 🌱 Construindo minha base do zero e aprendendo na prática
+- 📸 Compartilhando minha rotina no [Instagram](https://www.instagram.com/lucaspixels)
 - 📍 Olinda, Pernambuco — Brasil
