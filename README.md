@@ -2,7 +2,7 @@
 
 **`Desenvolvedor Júnior | Olinda, PE`**
 
-Oi, sou o Lucas, tenho 25 anos e sou de Olinda, Pernambuco. Uso esse espaço para praticar programação e guardar meus projetos. Também tô lá no **[Instagram](https://www.instagram.com/lucaspixels)**.
+Oi, sou o Lucas, tenho 25 anos e sou de Olinda, Pernambuco. Você também me encontra no **[Instagram](https://www.instagram.com/lucaspixels)**.
 
 <p align="left">
     <a href="https://github.com/lucaspixels?tab=followers">
