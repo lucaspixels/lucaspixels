@@ -1,8 +1,8 @@
 # Lucas Araujo
 
-**`Estudando programação | Olinda, PE`**
+**`Desenvolvedor Júnior | Olinda, PE`**
 
-Oi, sou o Lucas, tenho 25 anos e moro em Olinda, Pernambuco. Tô começando agora a estudar programação para conseguir minha primeira vaga como dev júnior e vou usar esse espaço para guardar o que eu for aprendendo. Também tô lá no **[Instagram](https://www.instagram.com/lucaspixels)**.
+Oi, sou o Lucas, tenho 25 anos e sou de Olinda, Pernambuco. Uso esse espaço para praticar programação e guardar meus projetos. Também tô lá no **[Instagram](https://www.instagram.com/lucaspixels)**.
 
 <p align="left">
     <a href="https://github.com/lucaspixels?tab=followers">
